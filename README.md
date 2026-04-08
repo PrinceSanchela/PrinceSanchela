@@ -9,7 +9,6 @@ Building reliable systems across the stack — from silicon to the cloud.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-prince--sanchela.vercel.app-000000?style=flat&logo=vercel&logoColor=white)](https://prince-sanchela.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Prince%20Sanchela-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/prince-sanchela)
-[![Kaggle Python](https://img.shields.io/badge/Kaggle-Python%20Certified-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/learn/certification/princesanchela/python)
 
 </div>
 
@@ -50,18 +49,6 @@ Building reliable systems across the stack — from silicon to the cloud.
   Small, focused Python modules for data handling, scripting, and problem‑solving, built while completing **Kaggle’s Python course** and beyond.  
 
 > More projects, write‑ups, and demos are available on the portfolio.
-
----
-
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<!-- Replace USERNAME with your GitHub username -->
-<img src="https://github-readme-stats.vercel.app/api?username=PrinceSanchela&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160" alt="GitHub Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com?user=PrinceSanchela&theme=tokyonight&hide_border=true" height="160" alt="GitHub Streak" />
-
-</div>
 
 ---
 
