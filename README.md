@@ -1,71 +1,33 @@
-<!-- PROFILE HEADER -->
-<div align="center">
+### Prince Sanchela
 
-# 👋 Hi, I’m **Prince Sanchela**
+**B.Tech VLSI @ SVNIT Surat** — Systems, Audio DSP & Full-Stack Developer.  
+Building deterministic software and hardware systems across embedded, desktop DSP, and web.
 
-**B.Tech VLSI @ SVNIT Surat · Full‑Stack Developer · IoT & Systems Enthusiast**
-
-Building reliable systems across the stack — from silicon to the cloud.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-prince--sanchela.vercel.app-000000?style=flat&logo=vercel&logoColor=white)](https://prince-sanchela.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prince%20Sanchela-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/prince-sanchela)
-
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-prince--sanchela.vercel.app-0f172a?style=flat-square&logo=vercel&logoColor=white)](https://prince-sanchela.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prince%20Sanchela-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/prince-sanchela)
+[![Email](https://img.shields.io/badge/Email-contact.princesanchela%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=38bdf8)](mailto:contact.princesanchela@gmail.com)
+[![Sponsor](https://img.shields.io/badge/Sponsor-Buy_Me_a_Coffee-0f172a?style=flat-square&logo=buy-me-a-coffee&logoColor=fbbf24)](https://buymeacoffee.com/princesanchela)
 
 ---
 
-## 🧭 About
+### Selected Work
 
-- Currently pursuing **B.Tech in VLSI** at **SVNIT Surat** with strong interest in digital design and embedded systems.  
-- Building **full‑stack applications** with a focus on clean architecture, DX, and performance.  
-- Exploring the intersection of **IoT, low‑level hardware** and **modern web technologies**.  
+| Project | Architecture & Highlights | Link |
+| :--- | :--- | :--- |
+| **LangVoi** | Native Python/Tkinter audio workstation with autocorrelation `F0` pitch tracking, online speech language ID (150+ languages), `-14 LUFS` mastering, and `SRT / VTT / DOCX` export. | [Repo](https://github.com/PrinceSanchela/LangVoi) |
+| **Real-Time-Gesture-Controlled-Bot** | Low-latency vision-controlled robot combining custom **YOLOv8** hand gesture recognition, an **ESP32** WebSocket server, and dual **BTS7960** motor drivers. | [Repo](https://github.com/PrinceSanchela/Real-Time-Gesture-Controlled-Bot) |
+| **Portfolio Platform** | Personal site deployed on **Vercel** featuring project write-ups, notes, and responsive UI. | [Live](https://prince-sanchela.vercel.app) |
+| **IoT Monitoring Prototype** | **Arduino** sensor data acquisition over serial paired with **Python** logging and telemetry visualization. | — |
 
 ---
 
-## 🛠️ Tech Stack
+### Stack
 
 | Domain | Technologies |
-|--------|-------------|
-| **Languages** | Python · JavaScript/TypeScript · C · Java |
-| **Frontend** | React · Next.js · HTML5 · CSS3 · Tailwind CSS |
-| **Backend** | Node.js · Express · REST APIs |
-| **Databases** | MongoDB · PostgreSQL (learning) |
-| **Hardware & IoT** | Arduino · basic sensors/actuators · serial comms |
-| **Tools & DevOps** | Git · GitHub · Vercel · Linux · VS Code |
-
----
-
-## 📌 Selected Projects
-
-> A few highlights representing how **Prince** approaches design, reliability, and developer experience.
-
-- **🌐 Portfolio Platform**  
-  End‑to‑end personal site deployed on **Vercel**, showcasing projects, blogs, and experiments with responsive UI and optimized assets.  
-
-- **📡 IoT Monitoring Prototype**  
-  Arduino‑based system for sensor data acquisition with serial communication and Python scripts for logging, basic analytics, and visualization.  
-
-- **📊 Python Utilities & Experiments**  
-  Small, focused Python modules for data handling, scripting, and problem‑solving, built while completing **Kaggle’s Python course** and beyond.  
-
-> More projects, write‑ups, and demos are available on the portfolio.
-
----
-
-## 🚀 Focus Areas for 2026
-
-- Sharpening **system design** and **backend architecture** skills.  
-- Deepening understanding of **VLSI + embedded systems** and connecting them with real‑world software use cases.  
-- Contributing more to **open source**, especially in tools, utilities, and educational resources.  
-
----
-
-## 📬 Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prince-sanchela)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://prince-sanchela.vercel.app)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princesanchela@gmail.com)
-
-</div>
+| :--- | :--- |
+| **Languages** | Python · C · TypeScript / JavaScript · Java |
+| **Audio & Vision** | NumPy · SoundFile · PyAV · Tkinter · YOLOv8 / OpenCV |
+| **Hardware & IoT** | VLSI · ESP32 · Arduino · Serial / WebSockets · Motor Drivers & Sensors |
+| **Web & Backend** | React · Next.js · Tailwind CSS · Node.js · Express · REST APIs |
+| **Databases** | MongoDB · PostgreSQL |
+| **Tooling** | Git · GitHub Actions · Linux · Vercel · VS Code |
